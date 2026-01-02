@@ -1,0 +1,33 @@
+# FastAPI & Web Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Database
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+alembic==1.13.1
+
+# LLM & AI
+litellm==1.17.9
+openai==1.12.0
+
+# Video Processing
+ffmpeg-python==0.2.0
+opencv-python==4.9.0.80
+mediapipe==0.10.9
+
+# External APIs
+requests==2.31.0
+# yt-dlp installed via Dockerfile binary (latest version)
+
+# Utilities
+python-dotenv==1.0.0
+tenacity==8.2.3
+
+# Development
+pytest==7.4.4
+pytest-asyncio==0.23.3
+httpx==0.26.0

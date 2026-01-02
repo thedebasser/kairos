@@ -1,0 +1,90 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Data directories (keep structure, ignore contents)
+data/outputs/*
+data/uploads/*
+!data/outputs/.gitkeep
+!data/uploads/.gitkeep
+
+# Documentation (keep structure, ignore files)
+docs/*
+!docs/.gitkeep
+
+# Scripts (ignore all)
+scripts/
+
+# Tests (ignore all)
+tests/
+
+# Assets (keep structure and READMEs, ignore content files)
+assets/fonts/*
+!assets/fonts/.gitkeep
+assets/memes/*
+!assets/memes/.gitkeep
+!assets/memes/README.md
+assets/sounds/*
+!assets/sounds/.gitkeep
+!assets/sounds/README.md
+
+# Operational data
+ops.json
+
+# Logs
+*.log
+logs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Database
+*.db
+*.sqlite
+
+# Docker volumes
+postgres_data/
